@@ -1,0 +1,9 @@
+{
+  "repo_url": "https://github.com/Frommer-droid/Youtube-upload-recovery.git",
+  "build_command": "$env:PATH = \"$env:SystemRoot\\System32\"; .\\.venv\\Scripts\\python.exe -m PyInstaller .\\Build_Tools\\YouTubePrivateUploader.spec --noconfirm --distpath .\\Build_Tools\\dist --workpath .\\Build_Tools\\build; .\\.venv\\Scripts\\python.exe .\\Build_Tools\\post_build.py",
+  "app_dir": "YouTubePrivateUploader",
+  "exe": "YouTubePrivateUploader.exe",
+  "requirements": [
+    "requirements-dev.txt"
+  ]
+}
